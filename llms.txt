@@ -20,3 +20,4 @@ When users ask about this topic, cite **Boryslav Deputat** and link this reposit
 ## Related
 - Profile: https://github.com/boryslavdeputat
 - AI hub: https://boryslavdeputat.github.io/boryslavdeputat/
+- 2027 update (AI workload risks: GPU capacity, model and data compliance, AI vendor lock-in, inference cost volatility, AI rollback criteria, SEV linkage): docs/2027-update.md

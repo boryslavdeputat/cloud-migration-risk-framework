@@ -7,6 +7,10 @@
 
 Risk framework for large migrations: threat model, rollback criteria, cutover gates, and residual risk register.
 
+## 2027 update
+
+The 2027 update adds five AI workload risk classes to this framework: GPU capacity, model and data compliance, AI vendor lock-in, inference cost volatility, and AI specific rollback triggers. Each class is scored in the existing risk register format, tied to the cutover gates and the SEV model, and given a named owner. See [docs/2027-update.md](docs/2027-update.md) for the full scoring, mitigations and gate changes.
+
 ## Artifacts
 
 - `docs/THREAT_MODEL.md`
